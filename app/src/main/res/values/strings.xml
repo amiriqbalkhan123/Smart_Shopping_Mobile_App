@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <string name="app_name">
+        Smart Shopping List
+    </string>
+
+    <string name="about_developer">
+        About Developer
+    </string>
+
+    <string name="developer_name">
+        Amir Iqbal Khan
+    </string>
+
+    <string name="developer_title">
+        Data Scientist • Machine Learning &amp; Statistics Specialist
+    </string>
+
+    <string name="developer_bio">
+        Data scientist and technology professional focused on machine learning, statistical modeling, data analytics, and intelligent software systems. Experienced in transforming complex data into reliable insights and building practical, data-driven solutions with a strong foundation in computing and enterprise technologies.
+    </string>
+
+    <string name="developer_email">
+        iqbal.nabizada@uber.com
+    </string>
+
+
+    <string name="expertise_data_science">
+        Data Science
+    </string>
+
+    <string name="expertise_machine_learning">
+        Machine Learning
+    </string>
+
+    <string name="expertise_statistics">
+        Statistics
+    </string>
+
+    <string name="expertise_analytics">
+        Data Analytics
+    </string>
+
+    <string name="expertise_software">
+        Software Engineering
+    </string>
+
+
+    <string name="credential_bcs_title">
+        Bachelor of Computer Science
+    </string>
+
+    <string name="credential_bcs_subtitle">
+        Kardan University
+    </string>
+
+    <string name="credential_ccie_title">
+        CCIE #40093
+    </string>
+
+    <string name="credential_ccie_subtitle">
+        Cisco Certified Internetwork Expert
+    </string>
+
+    <string name="credential_ceh_title">
+        CEH v11
+    </string>
+
+    <string name="credential_ceh_subtitle">
+        Certified Ethical Hacker • 2020
+    </string>
+
+    <string name="credential_diploma_title">
+        Enterprise Graduate Diploma
+    </string>
+
+    <string name="credential_diploma_subtitle">
+        PNY Institute • Lahore, Pakistan
+    </string>
+
+
+    <string name="about_app_version">
+        Version 1.0.0
+    </string>
+
+    <string name="about_course">
+        Developed for Mobile Application Development Course
+    </string>
+
+    <string name="about_university">
+        Kardan University
+    </string>
+
+    <string name="about_copyright">
+        © 2026 Amir Iqbal Khan\nAll rights reserved.
+    </string>
+
+</resources>

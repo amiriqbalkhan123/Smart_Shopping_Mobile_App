@@ -1,0 +1,30 @@
+<resources>
+    <!--  Brand: deep emerald + restrained champagne gold  -->
+    <color name="primary">#0E5B43</color>
+    <color name="primary_dark">#084633</color>
+    <color name="primary_container">#E5F2EC</color>
+    <color name="primary_container_strong">#CFE6DA</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="accent_gold">#B4893F</color>
+    <color name="accent_gold_soft">#F5ECD8</color>
+    <!--  Surfaces  -->
+    <color name="background">#F6F7F3</color>
+    <color name="surface">#FFFEFB</color>
+    <color name="surface_alt">#F0F4F1</color>
+    <color name="surface_pressed">#E8EEEA</color>
+    <color name="card_border">#D9E2DC</color>
+    <!--  Text  -->
+    <color name="text_primary">#142019</color>
+    <color name="text_secondary">#637168</color>
+    <color name="text_hint">#929E97</color>
+    <color name="border">#D9E2DC</color>
+    <!--  Semantic colors  -->
+    <color name="success">#1D7B4B</color>
+    <color name="warning">#B87514</color>
+    <color name="warning_soft">#FFF1D8</color>
+    <color name="danger">#B73535</color>
+    <color name="danger_soft">#FCEAEA</color>
+    <color name="danger_soft_pressed">#F4D5D5</color>
+    <color name="info">#356DA7</color>
+    <color name="shadow_soft">#18000000</color>
+</resources>
